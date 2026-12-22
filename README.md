@@ -1,16 +1,24 @@
-## Hi there 👋
+# Привет! Я начинающий аналитик данных 👋
 
-<!--
-**MikhailAshurov/MikhailAshurov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Изучаю аналитику данных в Яндекс Практикуме и развиваю практические навыки работы с данными.
 
-Here are some ideas to get you started:
+## Мои навыки
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **SQL:** запросы, JOIN, CTE, подзапросы, агрегация данных.
+- **Excel:** формулы, функции, сводные таблицы, диаграммы, анализ данных.
+
+## Мои проекты
+
+### SQL
+[Анализ расходов клиентов телеком-компании](https://github.com/ТВОЙ-ЛОГИН/data-analyst-portfolio/tree/main/SQL/project_01)
+
+### Excel
+[Анализ деятельности салона красоты Waves](https://github.com/ТВОЙ-ЛОГИН/data-analyst-portfolio/tree/main/Excel/project_01)
+
+## Обучение
+
+Яндекс Практикум — курс «Аналитик данных».
+
+## Моя цель
+
+Развиваться в сфере аналитики данных, совершенствовать навыки работы с SQL и Excel и применять аналитические инструменты для решения бизнес-задач.
