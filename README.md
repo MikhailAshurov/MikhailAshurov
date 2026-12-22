@@ -15,6 +15,12 @@
 ### Excel
 [Анализ деятельности салона красоты Waves](https://github.com/MikhailAshurov/data-analyst-portfolio/tree/main/Excel/project_01)
 
+## Моё портфолио
+
+Все мои учебные проекты собраны здесь:
+
+[Data Analyst Portfolio](https://github.com/MikhailAshurov/data-analyst-portfolio)
+
 ## Обучение
 
 Яндекс Практикум — курс «Аналитик данных».
