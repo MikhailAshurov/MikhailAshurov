@@ -10,10 +10,10 @@
 ## Мои проекты
 
 ### SQL
-[Анализ расходов клиентов телеком-компании](https://github.com/ТВОЙ-ЛОГИН/data-analyst-portfolio/tree/main/SQL/project_01)
+[Анализ расходов клиентов телеком-компании](https://github.com/MikhailAshurov/data-analyst-portfolio/tree/main/SQL/project_01)
 
 ### Excel
-[Анализ деятельности салона красоты Waves](https://github.com/ТВОЙ-ЛОГИН/data-analyst-portfolio/tree/main/Excel/project_01)
+[Анализ деятельности салона красоты Waves](https://github.com/MikhailAshurov/data-analyst-portfolio/tree/main/Excel/project_01)
 
 ## Обучение
 
