@@ -11,6 +11,7 @@
 
 ### SQL
 [Анализ расходов клиентов телеком-компании](https://github.com/MikhailAshurov/data-analyst-portfolio/tree/main/SQL/project_01)
+
 [Анализ активности доноров крови.](https://github.com/MikhailAshurov/data-analyst-portfolio/tree/main/SQL/project_02)
 
 
