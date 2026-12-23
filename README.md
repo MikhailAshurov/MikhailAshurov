@@ -18,6 +18,8 @@
 ### Excel
 [Анализ деятельности салона красоты Waves](https://github.com/MikhailAshurov/data-analyst-portfolio/tree/main/Excel/project_01)
 
+[Анализ обращений в службу поддержки английского языка Яндекс Практикума](https://github.com/MikhailAshurov/data-analyst-portfolio/tree/main/Excel/project_02)
+
 ## Моё портфолио
 
 Все мои учебные проекты собраны здесь:
